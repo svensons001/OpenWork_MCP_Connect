@@ -1,0 +1,21 @@
+// OpenClaw config excerpt: connect to OpenWork desktop via SSH stdio MCP.
+// Merge into your OpenClaw config under `mcp.servers`; replace the SSH target.
+{
+  mcp: {
+    servers: {
+      "openwork-ui": {
+        command: "ssh",
+        args: [
+          "-o", "BatchMode=yes",
+          "-o", "IdentitiesOnly=yes",
+          "-o", "ConnectTimeout=10",
+          "-o", "ServerAliveInterval=30",
+          "-i", "~/.ssh/openwork_mcp",
+          "user@openwork-host",
+          "npx", "-y", "openwork-ui-mcp",
+        ],
+        enabled: true,
+      },
+    },
+  },
+}
