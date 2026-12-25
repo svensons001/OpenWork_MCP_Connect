@@ -95,9 +95,7 @@ The probe sends `initialize` → `notifications/initialized` → `tools/list` an
 
 ## License
 
-Dual-licensed — choose either:
-
-MIT License - Copyright (c) 2026 Sven Hotzkow
 MIT License - Copyright (c) 2026 Sven Hotzkow
 
-Copyright (c) 2026 Sven Hotzkow
+See [LICENSE](LICENSE) for the full text.
+
